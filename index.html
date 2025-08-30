@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>To-Do list</title>
+  <link rel="stylesheet" href="TO_DO.css">
+</head>
+
+<body>
+  <h1>TO-DO List</h1>
+
+  <div class="Container">
+    <input type="text" id="tx" placeholder="Enter a Task">
+    <button id="btn" onclick="addTask()">Add</button>
+  </div>
+  
+  <ul id="newList">
+    <li>
+      Set the goal
+      <div>
+        <button class="get" onclick="getTask(this)">Get</button>
+        <button class="edit" onclick="editTask(this)">Edit</button>
+        <button class="mark" onclick="markTask(this)">Mark Read</button>
+        <button class="delete" onclick="deleteTask(this)">✖️</button>
+      </div>
+    </li>
+  </ul>
+
+  <script src="TO_DO.js"></script>
+  
+</body>
+</html>

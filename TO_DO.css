@@ -1,0 +1,86 @@
+h1{
+    text-align:center;
+    color:red;
+}
+
+.Container{
+  width:auto;
+  text-align:center;
+  margin:10px;
+  border:2px solid lightblue;
+  padding:10px;
+  border-radius:15px;
+}
+
+#btn{
+  width:80px;
+  height:40px;
+  margin:5px;
+  border-radius:15px;
+  background-color:mediumspringgreen;
+}
+
+#btn:hover{
+  background-color:rgb(112, 119, 112);
+}
+
+#tx{
+  width:200px;
+  height:40px;
+  border-radius:15px;
+}
+
+ul{
+  list-style-type:none;
+  padding:5px;
+  margin:5px;
+  width:80%;
+  border:2px solid lightblue;
+  border-radius:15px;
+}
+
+li{
+  background:#f9f9f9;
+  padding:0;
+  margin:5px;
+  border:1px solid #ccc;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  border-radius:15px;
+  font-weight:bold;
+  }
+
+button{
+  margin-left:5px;
+  border: none;
+  padding:5px;
+  cursor:pointer;
+  border-radius:15px;
+}
+
+.get{
+  background-color:orange;
+  color:white;
+}
+
+.edit{
+  background-color:blue;
+  color:white;
+}
+
+.mark{
+  background-color:green;
+  color:white;
+}
+
+.done{
+  text-decoration:line-through;
+  color:darkred;
+  font-weight: 500;
+}
+
+.delete{
+  background-color:red;
+  color:white;
+}
